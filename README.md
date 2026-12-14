@@ -60,16 +60,16 @@
 | 🛠️ **Building** | LearnHikmah platform &amp; Balzo finance app |
 | 📚 **Learning** | Agentic AI tool-calling, modern backend patterns |
 | 🤝 **Open to** | Full-Stack &amp; AI Engineer roles (Remote or Dhaka) |
-| 🔄 **Last refreshed** | <!--UPDATED_START-->2026-12-13<!--UPDATED_END--> |
+| 🔄 **Last refreshed** | <!--UPDATED_START-->2026-12-14<!--UPDATED_END--> |
 
 <!--AYAH_START-->
 <p align="center">
   <sub>✦ AYAH OF THE DAY ✦</sub>
 </p>
-<h3 align="center" dir="rtl">فَلْيَأْتُوا۟ بِحَدِيثٍۢ مِّثْلِهِۦٓ إِن كَانُوا۟ صَٰدِقِينَ</h3>
-<p align="center"><i>Then let them produce a statement like it, if they should be truthful.</i></p>
-<p align="center">যদি তারা সত্যবাদী হয়ে থাকে, তবেএর অনুরূপ কোন রচনা উপস্থিত করুক।</p>
-<p align="center"><sub>— Surah At-Tur 52:34</sub></p>
+<h3 align="center" dir="rtl">إِنَّ سَعْيَكُمْ لَشَتَّىٰ</h3>
+<p align="center"><i>Indeed, your efforts are diverse.</i></p>
+<p align="center">নিশ্চয় তোমাদের কর্ম প্রচেষ্টা বিভিন্ন ধরনের।</p>
+<p align="center"><sub>— Surah Al-Lail 92:4</sub></p>
 <!--AYAH_END-->
 
 <img src="assets/ui/divider-v2.svg" width="100%" alt="" />
