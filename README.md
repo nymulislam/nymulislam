@@ -60,16 +60,16 @@
 | 🛠️ **Building** | LearnHikmah platform &amp; Balzo finance app |
 | 📚 **Learning** | Agentic AI tool-calling, modern backend patterns |
 | 🤝 **Open to** | Full-Stack &amp; AI Engineer roles (Remote or Dhaka) |
-| 🔄 **Last refreshed** | <!--UPDATED_START-->2026-12-17<!--UPDATED_END--> |
+| 🔄 **Last refreshed** | <!--UPDATED_START-->2026-12-18<!--UPDATED_END--> |
 
 <!--AYAH_START-->
 <p align="center">
   <sub>✦ AYAH OF THE DAY ✦</sub>
 </p>
-<h3 align="center" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ يسٓ</h3>
-<p align="center"><i>Ya, Seen.</i></p>
-<p align="center">ইয়া-সীন</p>
-<p align="center"><sub>— Surah Yaseen 36:1</sub></p>
+<h3 align="center" dir="rtl">لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ</h3>
+<p align="center"><i>No headache will they have therefrom, nor will they be intoxicated -</i></p>
+<p align="center">যা পান করলে তাদের শিরঃপীড়া হবে না এবং বিকারগ্রস্ত ও হবে না।</p>
+<p align="center"><sub>— Surah Al-Waaqia 56:19</sub></p>
 <!--AYAH_END-->
 
 <img src="assets/ui/divider-v2.svg" width="100%" alt="" />
